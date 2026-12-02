@@ -3,7 +3,7 @@ public class test {
 
     public static void main(String[] args) {
 
-        if (Calculater.add(3, 2) != 4) {
+        if (Calculater.add(3, 2) != 5) {
             throw new RuntimeException("Test Failed");
         }
 
